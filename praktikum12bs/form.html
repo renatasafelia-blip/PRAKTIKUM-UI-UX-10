@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi Seminar/Workshop</title>
+
+</head>
+<body>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"> 
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<form>
+  <div class="form-group row">
+    <label for="nama" class="col-4 col-form-label">Nama Lengkap</label> 
+    <div class="col-8">
+      <input id="nama" name="nama" placeholder=" Masukkan nama" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="ttl" class="col-4 col-form-label">Tempat  Lahir</label> 
+    <div class="col-8">
+      <input id="ttl" name="ttl" placeholder="Tempat Lahir" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="text" class="col-4 col-form-label">Tanggal Lahir</label> 
+    <div class="col-8">
+      <div class="input-group">
+        <input id="text" name="text" placeholder="23 November 2006" type="text" class="form-control"> 
+        <div class="input-group-append">
+          <div class="input-group-text">
+            <i class="fa fa-calendar-o"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="form-group row">
+    <label class="col-4">Gender</label> 
+    <div class="col-8">
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="gender" id="gender_0" type="checkbox" class="custom-control-input" value="Laki-Laki"> 
+        <label for="gender_0" class="custom-control-label">Laki-Laki</label>
+      </div>
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="gender" id="gender_1" type="checkbox" class="custom-control-input" value="Perempuan"> 
+        <label for="gender_1" class="custom-control-label">Perempuan</label>
+      </div>
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="email" class="col-4 col-form-label">Email</label> 
+    <div class="col-8">
+      <input id="email" name="email" placeholder="Masukkan Email" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="Maj" class="col-4 col-form-label">Status Peserta</label> 
+    <div class="col-8">
+      <select id="Maj" name="Maj" class="custom-select">
+        <option value="Mahasiswa">Mahasiswa</option>
+        <option value="Umum">Umum</option>
+      </select>
+    </div>
+  </div> 
+  <div class="form-group row">
+    <div class="offset-4 col-8">
+      <button name="submit" type="submit" class="btn btn-primary">Submit</button>
+    </div>
+  </div>
+</form>
+</body>
+</html>
